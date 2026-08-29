@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Web Loop"
+  short_description: "Delegate planning to DeepSeek; execute safely in the host"
+  default_prompt: "Use $deepseek-web-loop to complete this task through the signed-in DeepSeek web UI."
